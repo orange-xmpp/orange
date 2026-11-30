@@ -3,7 +3,7 @@
 
 # 0009. How server modules are built and loaded
 
-- **Status:** Proposed
+- **Status:** Accepted
 - **Date:** 2026-10-28
 - **Deciders:** mb6ockatf
 - **Issue:** #119
