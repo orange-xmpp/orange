@@ -3,7 +3,7 @@
 
 # 0002. Concurrency model
 
-- **Status:** Proposed
+- **Status:** Accepted
 - **Date:** 2026-10-22
 - **Deciders:** mb6ockatf
 - **Issue:** #3
