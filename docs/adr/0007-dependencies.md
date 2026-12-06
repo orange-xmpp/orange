@@ -39,8 +39,8 @@ Forces and constraints:
 
 Questions this ADR must answer:
 
-- [x] Why standalone asio, expat, OpenSSL 3, SQLite and Catch2 v3, and what each
-  one was weighed against.
+- [x] Why standalone asio, expat, OpenSSL 3.5, SQLite and Catch2 v3, and what
+  each one was weighed against.
 - [x] Bundled or system packages; minimum versions checked in `configure.ac`.
 - [x] The rule for adding a new dependency: who approves it, what it must
   justify (license, Debian packaging, maintenance).
@@ -94,12 +94,12 @@ Questions this ADR must answer:
 
 ## Decision
 
-We depend on standalone asio, expat, OpenSSL 3, SQLite and Catch2 v3.
+We depend on standalone asio, expat, OpenSSL 3.5, SQLite and Catch2 v3.
 
 Why these beat the others: each is the smallest mature, widely packaged option
 that does the job without a larger dependency closure. Standalone asio gives the
 async model and coroutines without Boost. expat is a push parser with the
-smallest attack surface for XML from the network. OpenSSL 3 is the TLS library
+smallest attack surface for XML from the network. OpenSSL 3.5 is the TLS library
 that asio supports and that Debian patches. SQLite replaces a storage engine we
 would otherwise write. Catch2 v3 gives a good test workflow without a mocking
 framework we do not want. We never write our own TLS, XML parser or storage
